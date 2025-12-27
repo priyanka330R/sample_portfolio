@@ -1,0 +1,73 @@
+body {
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     margin: 0%;
+     background-color: bisque;
+     color: chocolate;
+}
+.contact {
+    background-color: cadetblue;
+    text-align: left;
+    color: darkslategrey;
+    box-shadow: 0px 0px 30px rgb(14, 67, 71);
+}
+.projects {
+    background-color: transparent;
+    padding: 10px;
+    box-shadow: none;
+    display: flex;
+    gap: 70px;
+}
+
+header {
+    background-color: rgb(105, 150, 150);  
+    padding: 20px;
+    text-align: center;
+    color: rgb(9, 67, 67);
+    width: 100%;
+}
+section, .contact,footer,.about,.skills,.about {
+    width: 80%;
+    max-width: 900px;
+    margin:20px auto;
+    padding: 20px;
+    border-radius: 30px;
+}
+.skills {
+    background-color: rgb(184, 144, 102);
+    color: rgb(2, 13, 13);
+    padding: 20px;
+    box-shadow: 0px 0px 20px rgb(19, 3, 3);
+}
+.about {
+    background-color: rgb(184, 144, 102);
+    color: rgb(11, 46, 46);
+    padding: 20px;
+    box-shadow: 0px 0px 30px rgb(19, 3, 3);
+}
+.login{
+    background-color: rgb(184, 144, 102);
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px rgb(19, 3, 3);
+    color: black;
+    flex: 1;
+}
+.restaurant{
+    background-color: rgb(184, 144, 102);
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px rgb(19, 3, 3);
+    color: black;
+    flex: 1;
+}
+footer {
+    width: 100%; 
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    border-radius: 0;
+    background-color: #a29e9e; 
+    color: black;
+    text-align: center;
+    padding: 20px 0;
+}
